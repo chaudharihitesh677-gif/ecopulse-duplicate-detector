@@ -1,0 +1,20 @@
+{
+  "dataset_root": "dataset",
+  "total_metadata_rows": 0,
+  "total_valid_images_on_disk": 0,
+  "total_incident_folders": 0,
+  "verified_label_count": 0,
+  "unverified_label_count": 0,
+  "missing_files": [],
+  "invalid_formats": [],
+  "corrupted_images": [],
+  "duplicate_sha256": {},
+  "duplicate_image_ids": [],
+  "missing_incident_ids": [],
+  "untracked_images_missing_metadata": [],
+  "incorrect_folder_organization": [],
+  "incorrect_csv_paths": [],
+  "unverified_image_ids": [],
+  "insufficient_photo_incidents": {},
+  "ready_for_training": false
+}

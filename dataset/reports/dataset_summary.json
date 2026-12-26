@@ -1,0 +1,16 @@
+{
+  "total_photographs_present": 0,
+  "total_incident_folders": 0,
+  "photographs_per_incident": {},
+  "missing_images": 0,
+  "corrupted_images": 0,
+  "duplicate_file_groups": 0,
+  "verified_labels": 0,
+  "unverified_labels": 0,
+  "positive_pair_count": 0,
+  "negative_pair_count": 0,
+  "train_incident_count": 0,
+  "validation_incident_count": 0,
+  "test_incident_count": 0,
+  "ready_for_training": false
+}
